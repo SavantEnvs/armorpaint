@@ -1,0 +1,11 @@
+project: savantenvs/armorpaint
+target: fbx
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fbx/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_fbx
+    libfuzzer: true
+    timeout: 5

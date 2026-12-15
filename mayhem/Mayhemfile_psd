@@ -1,0 +1,11 @@
+project: savantenvs/armorpaint
+target: psd
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/psd/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_psd
+    libfuzzer: true
+    timeout: 5

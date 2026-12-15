@@ -1,0 +1,11 @@
+project: savantenvs/armorpaint
+target: gltf
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/gltf/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_gltf
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,11 @@
+project: savantenvs/armorpaint
+target: tiff
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/tiff/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_tiff
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,11 @@
+project: savantenvs/armorpaint
+target: exr
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/exr/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_exr
+    libfuzzer: true
+    timeout: 5
